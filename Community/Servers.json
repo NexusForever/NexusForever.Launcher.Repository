@@ -10,14 +10,6 @@
             "Website": null,
             "Discord": null,
             "Custom": false
-        },
-        {
-            "Name": "Kirmmin's Test Server",
-            "Description": null,
-            "Address": "ws-test.kirmm.in",
-            "Website": "https://ws-test.kirmm.in",
-            "Discord": null,
-            "Custom": false
         }
     ]
 }
